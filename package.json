@@ -15,9 +15,9 @@
   "license": "ISC",
   "type": "commonjs",
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.3",
     "husky": "^9.1.7",
-    "prettier": "^3.9.10"
+    "prettier": "^3.10.3"
   }
 }
